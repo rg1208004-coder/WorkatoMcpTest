@@ -15,3 +15,7 @@ class Login:
 if __name__ == "__main__":
     user = Login()
     print(user.login("admin", "admin123"))
+
+if __name_new__ == "__main__":
+    user = Login()
+    print(user.login("admin", "admin123"))
